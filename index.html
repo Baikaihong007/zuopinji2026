@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>设计师个人作品网站</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="navbar-left">
+            <div class="nav-avatar">
+                <div class="avatar-circle"></div>
+            </div>
+            <div class="nav-name">设计师姓名</div>
+        </div>
+        <div class="nav-links">
+            <a href="home.html" class="nav-link active">主页</a>
+            <a href="works.html" class="nav-link">作品展示</a>
+            <a href="capabilities.html" class="nav-link">个人能力</a>
+            <a href="resume.html" class="nav-link">工作履历</a>
+            <a href="contact.html" class="nav-link">联系方式</a>
+        </div>
+    </nav>
+
+    <!-- 主页 -->
+    <section id="home" class="home">
+        <div class="home-bg"></div>
+        <div class="particles"></div>
+        <div class="home-content">
+            <div class="home-avatar">
+                <div class="avatar-circle"></div>
+            </div>
+            <h1>设计，是一种态度</h1>
+            <p>专注于创造有温度的设计作品</p>
+        </div>
+        <div class="home-modules">
+            <div class="module-card" data-target="#home">
+                <div class="module-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9 22 9 12 15 12 15 22"/>
+                    </svg>
+                </div>
+                <h3>主页</h3>
+                <p>个人设计品牌展示平台</p>
+                <div class="module-tags">
+                    <span class="tag">设计理念</span>
+                    <span class="tag">品牌形象</span>
+                </div>
+            </div>
+            <div class="module-card" data-target="#works">
+                <div class="module-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                        <polyline points="21 15 16 10 5 21"/>
+                    </svg>
+                </div>
+                <h3>作品展示</h3>
+                <p>精选设计作品，展现专业能力</p>
+                <div class="module-tags">
+                    <span class="tag">UI设计</span>
+                    <span class="tag">视觉设计</span>
+                    <span class="tag">品牌设计</span>
+                </div>
+            </div>
+            <div class="module-card" data-target="#capabilities">
+                <div class="module-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>
+                    </svg>
+                </div>
+                <h3>个人能力</h3>
+                <p>专业技能与工具掌握程度</p>
+                <div class="module-tags">
+                    <span class="tag">PS</span>
+                    <span class="tag">AI</span>
+                    <span class="tag">Figma</span>
+                    <span class="tag">C4D</span>
+                </div>
+            </div>
+            <div class="module-card" data-target="#resume">
+                <div class="module-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                    </svg>
+                </div>
+                <h3>工作履历</h3>
+                <p>职业经历与项目经验</p>
+                <div class="module-tags">
+                    <span class="tag">全职</span>
+                    <span class="tag">兼职</span>
+                    <span class="tag">项目合作</span>
+                </div>
+            </div>
+            <div class="module-card" data-target="#contact">
+                <div class="module-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22 6 12 13 2 6"/>
+                    </svg>
+                </div>
+                <h3>联系方式</h3>
+                <p>沟通合作，共同成长</p>
+                <div class="module-tags">
+                    <span class="tag">电话</span>
+                    <span class="tag">邮箱</span>
+                    <span class="tag">社交账号</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section id="works" class="section">
+        <div class="section-header">
+            <h2>作品展示</h2>
+            <p>精选设计作品，展现专业能力</p>
+        </div>
+        <div class="works-filter">
+            <button class="filter-btn active" data-filter="all">全部</button>
+            <button class="filter-btn" data-filter="ui">UI设计</button>
+            <button class="filter-btn" data-filter="visual">视觉设计</button>
+            <button class="filter-btn" data-filter="brand">品牌设计</button>
+        </div>
+        <div class="works-grid">
+            <div class="work-item" data-category="ui">
+                <div class="work-image">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="UI设计作品">
+                </div>
+                <div class="work-info">
+                    <h3>移动应用界面</h3>
+                    <p>以用户体验为核心，设计直观易用的界面</p>
+                    <div class="work-tags">
+                        <span class="tag">UI设计</span>
+                        <span class="tag">移动端</span>
+                    </div>
+                </div>
+            </div>
+            <div class="work-item" data-category="visual">
+                <div class="work-image">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="视觉设计作品">
+                </div>
+                <div class="work-info">
+                    <h3>品牌视觉识别</h3>
+                    <p>通过简约线条与色彩对比，打造独特品牌形象</p>
+                    <div class="work-tags">
+                        <span class="tag">视觉设计</span>
+                        <span class="tag">品牌</span>
+                    </div>
+                </div>
+            </div>
+            <div class="work-item" data-category="brand">
+                <div class="work-image">
+                    <img src="https://images.unsplash.com/photo-1594269073859-9028b4c8330a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="品牌设计作品">
+                </div>
+                <div class="work-info">
+                    <h3>标志设计</h3>
+                    <p>简洁有力的视觉符号，传达品牌核心价值</p>
+                    <div class="work-tags">
+                        <span class="tag">品牌设计</span>
+                        <span class="tag">标志</span>
+                    </div>
+                </div>
+            </div>
+            <div class="work-item" data-category="ui">
+                <div class="work-image">
+                    <img src="https://images.unsplash.com/photo-1517292987719-0369a794ec0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="UI设计作品">
+                </div>
+                <div class="work-info">
+                    <h3>网站设计</h3>
+                    <p>融合现代美学与功能性，打造沉浸式体验</p>
+                    <div class="work-tags">
+                        <span class="tag">UI设计</span>
+                        <span class="tag">网页</span>
+                    </div>
+                </div>
+            </div>
+            <div class="work-item" data-category="visual">
+                <div class="work-image">
+                    <img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="视觉设计作品">
+                </div>
+                <div class="work-info">
+                    <h3>产品包装</h3>
+                    <p>通过材质与结构创新，提升产品视觉吸引力</p>
+                    <div class="work-tags">
+                        <span class="tag">视觉设计</span>
+                        <span class="tag">包装</span>
+                    </div>
+                </div>
+            </div>
+            <div class="work-item" data-category="brand">
+                <div class="work-image">
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="品牌设计作品">
+                </div>
+                <div class="work-info">
+                    <h3>印刷品设计</h3>
+                    <p>结合排版与图形元素，创造富有层次感的视觉体验</p>
+                    <div class="work-tags">
+                        <span class="tag">品牌设计</span>
+                        <span class="tag">印刷</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 个人能力 -->
+    <section id="capabilities" class="section">
+        <div class="section-header">
+            <h2>个人能力</h2>
+            <p>专业技能与工具掌握程度</p>
+        </div>
+        <div class="capabilities-container">
+            <div class="capability-item">
+                <div class="capability-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                        <polyline points="21 15 16 10 5 21"/>
+                    </svg>
+                </div>
+                <h3>UI/UX设计</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 95%;"></div>
+                </div>
+                <p>用户界面设计、用户体验设计、原型设计</p>
+            </div>
+            <div class="capability-item">
+                <div class="capability-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>
+                    </svg>
+                </div>
+                <h3>视觉设计</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 90%;"></div>
+                </div>
+                <p>品牌视觉识别、标志设计、包装设计</p>
+            </div>
+            <div class="capability-item">
+                <div class="capability-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <h3>工具掌握</h3>
+                <div class="tool-grid">
+                    <div class="tool-item">
+                        <span class="tool-name">Photoshop</span>
+                        <div class="progress-bar small">
+                            <div class="progress-fill" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">Illustrator</span>
+                        <div class="progress-bar small">
+                            <div class="progress-fill" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">Figma</span>
+                        <div class="progress-bar small">
+                            <div class="progress-fill" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="tool-item">
+                        <span class="tool-name">C4D</span>
+                        <div class="progress-bar small">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 工作履历 -->
+    <section id="resume" class="section">
+        <div class="section-header">
+            <h2>工作履历</h2>
+            <p>职业经历与项目经验</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">2022 - 至今</div>
+                <div class="timeline-content">
+                    <h3>高级UI/UX设计师</h3>
+                    <p class="company">科技有限公司</p>
+                    <p>负责公司产品的用户界面设计和用户体验优化，参与产品从概念到上线的全流程设计工作。</p>
+                    <div class="timeline-tags">
+                        <span class="tag">全职</span>
+                        <span class="tag">UI设计</span>
+                        <span class="tag">UX设计</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2020 - 2022</div>
+                <div class="timeline-content">
+                    <h3>品牌设计师</h3>
+                    <p class="company">设计工作室</p>
+                    <p>负责品牌视觉识别系统设计，包括标志设计、品牌手册、包装设计等，为多个客户提供专业的品牌设计服务。</p>
+                    <div class="timeline-tags">
+                        <span class="tag">全职</span>
+                        <span class="tag">品牌设计</span>
+                        <span class="tag">视觉设计</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2018 - 2020</div>
+                <div class="timeline-content">
+                    <h3>UI设计师</h3>
+                    <p class="company">互联网公司</p>
+                    <p>负责公司网站和移动应用的界面设计，参与用户研究和交互设计，提升产品的用户体验。</p>
+                    <div class="timeline-tags">
+                        <span class="tag">全职</span>
+                        <span class="tag">UI设计</span>
+                        <span class="tag">网页设计</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="section">
+        <div class="section-header">
+            <h2>联系方式</h2>
+            <p>沟通合作，共同成长</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                </div>
+                <h3>电话</h3>
+                <p>138-0000-0000</p>
+                <a href="tel:138-0000-0000" class="contact-link">一键拨打</a>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                </div>
+                <h3>邮箱</h3>
+                <p>design@example.com</p>
+                <a href="mailto:design@example.com" class="contact-link">发送邮件</a>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                </div>
+                <h3>Behance</h3>
+                <p>behance.net/designer</p>
+                <a href="https://www.behance.net/designer" target="_blank" class="contact-link">访问主页</a>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                        <rect x="2" y="9" width="4" height="12"/>
+                        <circle cx="4" cy="4" r="2"/>
+                    </svg>
+                </div>
+                <h3>站酷</h3>
+                <p>zcool.com.cn/designer</p>
+                <a href="https://www.zcool.com.cn/designer" target="_blank" class="contact-link">访问主页</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="footer-avatar">
+                    <div class="avatar-circle"></div>
+                </div>
+                <div class="footer-name">设计师姓名</div>
+            </div>
+            <div class="footer-links">
+                <a href="home.html" class="footer-link">主页</a>
+                <a href="works.html" class="footer-link">作品展示</a>
+                <a href="capabilities.html" class="footer-link">个人能力</a>
+                <a href="resume.html" class="footer-link">工作履历</a>
+                <a href="contact.html" class="footer-link">联系方式</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.behance.net/designer" target="_blank" class="footer-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                </a>
+                <a href="https://www.zcool.com.cn/designer" target="_blank" class="footer-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                        <rect x="2" y="9" width="4" height="12"/>
+                        <circle cx="4" cy="4" r="2"/>
+                    </svg>
+                </a>
+                <a href="mailto:design@example.com" class="footer-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                </a>
+                <a href="tel:138-0000-0000" class="footer-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="footer-copyright">
+                <p>© 2026 设计师个人作品网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
